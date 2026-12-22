@@ -8,6 +8,8 @@
 
 <p align="center">遥控器与手机点歌 · i歌霸与 YC 曲库 · 本地、U 盘及网盘播放</p>
 
+> 本仓库是 [Gitee 上游项目](https://gitee.com/yangyachao-X/maidong-ktv) 的 GitHub 完整镜像，保留全部分支、标签与提交历史。
+
 ## ⚠️ 严正声明 (Important Notice)
 
 本软件是**完全免费且公开源码**的个人学习与技术交流项目。
@@ -70,17 +72,8 @@
 
 三种位置统一识别应用编号文件与 `歌手-歌名` 文件。详细配置、权限及连接测试见 [OpenList 设置说明](docs/openlist.md)。
 
-## 附录 · 贡献者致谢
 
-仓库首页右侧的「贡献者」由 Gitee 自动统计。点击「全部」可查看本分支的完整名单，Gitee 可能提示登录。 [Gitee 贡献者](https://gitee.com/yangyachao-X/maidong-ktv/contributors?ref=feature%2Figeba-media)
-
-感谢通过 PR 帮助改进麦动 KTV 的贡献者。
-
-- **HaoZi** 提供 YC 曲库索引、账号接入和在线流式播放模块。 [HaoZi11111](https://gitee.com/HaoZi11111) · [PR #4](https://gitee.com/yangyachao-X/maidong-ktv/pulls/4)
-- **survive_thrive** 适配电视存储路径，修复排行榜渲染和手机搜索超时。 [DHJ151250](https://gitee.com/DHJ151250) · [PR #3](https://gitee.com/yangyachao-X/maidong-ktv/pulls/3)
-- **GJtest2024** 修复全屏播放进度条的遥控器焦点与拖动，增加本地、NAS 直读和需下载三种歌曲来源标识。 [GJ20261108](https://gitee.com/GJ20261108) · [PR #1](https://gitee.com/yangyachao-X/maidong-ktv/pulls/1) · [PR #2](https://gitee.com/yangyachao-X/maidong-ktv/pulls/2)
-
-## 赞助支持
+## 赞助支持原作者
 
 - 感谢各位的使用与支持，留下您的一点小心意，请我媳妇儿喝杯奶茶吧~~
 
